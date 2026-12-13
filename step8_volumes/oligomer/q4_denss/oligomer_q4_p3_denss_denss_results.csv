@@ -1,0 +1,22 @@
+# DENSS results summary
+# Input file: o4_denss.out
+# Output prefix: oligomer_q4_p3_denss
+# Output directory: D:\БиоФизика\биофизика 7 семестр\рентген\6VXX\step7_results
+# Mode: Slow
+# Total number of reconstructions: 1
+# Number of electrons in molecule: 10000
+# Averaged: True
+# Refined: True
+# Symmetry applied: True
+# N-fold rotational symmetry: 3
+# Symmetry axis: X
+# Symmetry type: Cyclical
+
+# AMBIMETER results
+# Compatible shape categories: 17
+# Ambiguity score: 1.230
+# AMBIMETER says:  3D reconstruction is potentially unique
+
+# Individual model results
+Model,Chi^2,Rg,Support_Volume,Mean_RSC
+1,0.86814,49.18,1022970.56,

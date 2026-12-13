@@ -1,0 +1,56 @@
+  C R Y S O L    Version 2.8.3  -- 04/10/12
+ 
+ 
+ -- Program  started  at   10-Dec-2026   12:44:40--
+ 
+ --------  Real space resolution and grid  -------- 
+ 
+  Maximum order of harmonics ............................ : 50
+  Order of Fibonacci grid ............................... : 18
+  Total number of directions ............................ : 4182
+ 
+ ------------  Reciprocal space grid  -------------
+ 
+   in s = 4*pi*sin(theta)/lambda [1/angstrom] 
+  Maximum scattering angle .............................. : 0.3650
+  Number of angular points .............................. : 256
+ 
+ --- Structural parameters (sizes in angstroms) --- 
+ 
+ PDB file name .......................................... : monomer.pdb
+  Number of atoms read .................................. : 7604
+ Geometric Center:   17.093    5.970   -0.051
+  Number of C ........................................... : 4861
+  Number of N ........................................... : 1262
+  Number of O ........................................... : 1448
+  Number of S ........................................... : 33
+ For  917  zero directions radius    4.38 assumed
+ Center of the excess electron density: -0.042 -0.357  0.352
+ Electron   Rg   :  43.79       Envelope   Rg      :  42.69    
+ Shape      Rg   :  43.85       Envelope  volume   : 0.2075E+06
+ Shell    volume : 0.4320E+05   Envelope  surface  : 0.1334E+05
+ Shell      Rg   :  50.53       Envelope  radius   :  92.80    
+ Shell    width  :  3.000       Envelope  diameter :  162.8    
+ Molecular Weight: 0.1078E+06   Dry volume         : 0.1307E+06
+ Displaced volume: 0.1354E+06   Average atomic rad.:  1.620    
+ Number of residuals :     972
+ 
+ -- No data fitting, parameters entered manually --
+ 
+ Solvent density ........................................ : 0.3340
+ Contrast of the solvation shell ........................ : 3.000E-02
+ Average atomic radius .................................. : 1.620
+ Excluded Volume ........................................ : 1.3539E+05
+ Average atomic volume .................................. : 17.80
+ Rg ( Atoms - Excluded volume + Shell ) ................. : 44.31
+ Rg from the slope of net intensity ..................... : 44.99
+ Average electron density ............................... : 0.4252
+  
+ ----------------  Output files  ------------------
+  
+ Coefficients   saved to file monomer01.flm
+ CRYSOL data    saved to file monomer01.sav
+ Intensities    saved to file monomer01.int
+ Net amplitudes saved to file monomer01.alm
+ 
+  C R Y S O L    Version 2.8.3  -- 04/10/12 ----  terminated at   10-Dec-2026   12:45:00--

@@ -1,0 +1,180 @@
+  === GASBOR 2.3i (r10553) started on   12-Dec-2026   14:42:17
+ Computation mode ....................................... : User
+ Project identifier ..................................... : monomer_q7_P1_gas
+ Project description:
+ Initialized random seed as ..................... : 772567088381365356
+ GNOM file name ......................................... : m7.out
+ Data set title
+ Maximum diameter of the particle ....................... : 153.3
+ Radius of gyration ..................................... : 44.68
+ Number of GNOM data points ............................. : 100
+ Maximum s value [1/angstrom] ........................... : 0.1431
+ Number of Shannon channels ............................. : 6.984
+ Reduced s maximum ...................................... : 0.1417
+ Reduced number of Shannon channels ..................... : 6.914
+ Number of knots in the curve to fit .................... : 14
+ Point symmetry of the particle ......................... : P1
+ Number of equivalent positions ......................... : 1
+ Total number of residues ............................... : 972
+ Packing radius of dummy atoms .......................... : 1.900
+  Number of dummy waters ................................ : 611
+ Excluded volume per residue ............................ : 28.73
+ Radius of the search volume ............................ : 76.64
+ Histogram penalty weight ............................... : 1.000E-03
+ Bond length penalty weight ............................. : 1.000E-02
+ Discontiguity penalty weight ........................... : 1.000E-02
+ Peripheral penalty weight .............................. : 1.000
+ Expected particle anisometry ........................... : Unknown
+ Contrast of the hydration layer ........................ : 3.000E-02
+ Histogram penalty value ................................ : 29.21
+ Bond length penalty value .............................. : 0.5412
+ Initial DRM # of graphs ................................ : 795
+ Discontiguity   value .................................. : 5.088
+ Peripheral penalty value ............................... : 0.2869
+ Weight: 0-2 = s^2, 3-5 = s, 6 = log .................... : 2
+ *** Accounting for constant background ***
+ Initial scale factor ................................... : 0.8324
+ Constant background subtracted ......................... : 5.7953E+06
+ Initial R^2 factor ..................................... : 5.435E-02
+ Initial R   factor ..................................... : 0.2331
+ Initial penalty ........................................ : 0.3724
+ Initial fVal ........................................... : 0.4267
+ R-factor fixing threshold .............................. : 0.0
+ Fixing threshold for PenCha ............................ : 0.0
+ Fixing threshold for PenLen ............................ : 0.0
+ Initial annealing temperature .......................... : 1.000E-03
+ Annealing schedule factor .............................. : 0.9000
+ # of independent atoms to modify ....................... : 1
+ Max # of iterations at each T .......................... : 155000
+ Max # of successes at each T ........................... : 15500
+ Min # of successes to continue ......................... : 155
+ Max # of annealing steps ............................... : 100
+  ====  Simulated annealing procedure started  ====
+ j:   1 T: 0.100E-02 Suc: 15500 Eva:    17005 CPU:  0.316E+01 SqF: 0.5071
+  Rf: 0.16488 His: 27.37 Bnd: 1.527 Dis:0.7903 Per :0.1794
+ j:   2 T: 0.900E-03 Suc: 15500 Eva:    34117 CPU:  0.628E+01 SqF: 0.4732
+  Rf: 0.16072 His: 25.79 Bnd: 1.702 Dis:1.2060 Per :0.1769
+ j:   3 T: 0.810E-03 Suc: 15500 Eva:    51315 CPU:  0.952E+01 SqF: 0.4378
+  Rf: 0.14851 His: 23.34 Bnd: 1.664 Dis:0.9877 Per :0.1825
+ j:   4 T: 0.729E-03 Suc: 15500 Eva:    68675 CPU:  0.127E+02 SqF: 0.4101
+  Rf: 0.10886 His: 25.66 Bnd: 1.602 Dis:0.9339 Per :0.1982
+ j:   5 T: 0.656E-03 Suc: 15500 Eva:    86270 CPU:  0.160E+02 SqF: 0.3899
+  Rf: 0.10603 His: 24.08 Bnd: 1.483 Dis:1.3264 Per :0.2059
+ j:   6 T: 0.590E-03 Suc: 15500 Eva:   104089 CPU:  0.191E+02 SqF: 0.3620
+  Rf: 0.09185 His: 25.17 Bnd: 1.472 Dis:1.0157 Per :0.2080
+ j:   7 T: 0.531E-03 Suc: 15500 Eva:   121941 CPU:  0.221E+02 SqF: 0.3378
+  Rf: 0.09323 His: 21.81 Bnd: 1.342 Dis:0.9551 Per :0.2146
+ j:   8 T: 0.478E-03 Suc: 15500 Eva:   139964 CPU:  0.255E+02 SqF: 0.3222
+  Rf: 0.08082 His: 23.42 Bnd: 1.367 Dis:0.9498 Per :0.2217
+ j:   9 T: 0.430E-03 Suc: 15500 Eva:   158263 CPU:  0.288E+02 SqF: 0.3067
+  Rf: 0.06491 His: 22.76 Bnd: 1.438 Dis:0.9551 Per :0.2329
+ j:  10 T: 0.387E-03 Suc: 15500 Eva:   176885 CPU:  0.321E+02 SqF: 0.2932
+  Rf: 0.07144 His: 22.70 Bnd: 1.355 Dis:0.9632 Per :0.2332
+ j:  11 T: 0.349E-03 Suc: 15500 Eva:   195743 CPU:  0.354E+02 SqF: 0.2768
+  Rf: 0.05797 His: 22.08 Bnd: 1.119 Dis:0.9392 Per :0.2516
+ j:  12 T: 0.314E-03 Suc: 15500 Eva:   214972 CPU:  0.388E+02 SqF: 0.2633
+  Rf: 0.05337 His: 20.42 Bnd: 1.145 Dis:0.9767 Per :0.2524
+ j:  13 T: 0.282E-03 Suc: 15500 Eva:   234484 CPU:  0.424E+02 SqF: 0.2548
+  Rf: 0.04543 His: 20.33 Bnd: 1.113 Dis:1.0445 Per :0.2628
+ j:  14 T: 0.254E-03 Suc: 15500 Eva:   254405 CPU:  0.460E+02 SqF: 0.2403
+  Rf: 0.04340 His: 19.63 Bnd: 0.843 Dis:1.0329 Per :0.2703
+ j:  15 T: 0.229E-03 Suc: 15500 Eva:   274733 CPU:  0.494E+02 SqF: 0.2330
+  Rf: 0.03599 His: 20.23 Bnd: 0.919 Dis:0.8463 Per :0.2891
+ j:  16 T: 0.206E-03 Suc: 15500 Eva:   295458 CPU:  0.529E+02 SqF: 0.2280
+  Rf: 0.03646 His: 19.90 Bnd: 0.793 Dis:1.0416 Per :0.2926
+ j:  17 T: 0.185E-03 Suc: 15500 Eva:   316836 CPU:  0.567E+02 SqF: 0.2130
+  Rf: 0.03380 His: 18.93 Bnd: 0.861 Dis:0.6890 Per :0.2860
+ j:  18 T: 0.167E-03 Suc: 15500 Eva:   338881 CPU:  0.605E+02 SqF: 0.2059
+  Rf: 0.02993 His: 18.33 Bnd: 0.703 Dis:0.8109 Per :0.2883
+ j:  19 T: 0.150E-03 Suc: 15500 Eva:   361752 CPU:  0.644E+02 SqF: 0.2021
+  Rf: 0.04194 His: 17.98 Bnd: 0.745 Dis:0.7224 Per :0.2852
+ j:  20 T: 0.135E-03 Suc: 15500 Eva:   385183 CPU:  0.685E+02 SqF: 0.1986
+  Rf: 0.03372 His: 18.28 Bnd: 0.755 Dis:0.6911 Per :0.3049
+ j:  21 T: 0.122E-03 Suc: 15500 Eva:   409538 CPU:  0.728E+02 SqF: 0.1897
+  Rf: 0.02694 His: 17.98 Bnd: 0.639 Dis:0.6489 Per :0.2979
+ j:  22 T: 0.109E-03 Suc: 15500 Eva:   434917 CPU:  0.771E+02 SqF: 0.1860
+  Rf: 0.02532 His: 16.81 Bnd: 0.634 Dis:0.7288 Per :0.2934
+ j:  23 T: 0.985E-04 Suc: 15500 Eva:   461278 CPU:  0.816E+02 SqF: 0.1780
+  Rf: 0.01785 His: 17.46 Bnd: 0.552 Dis:0.5514 Per :0.2974
+ j:  24 T: 0.886E-04 Suc: 15500 Eva:   488590 CPU:  0.863E+02 SqF: 0.1762
+  Rf: 0.02853 His: 16.84 Bnd: 0.526 Dis:0.5658 Per :0.3149
+ j:  25 T: 0.798E-04 Suc: 15500 Eva:   517289 CPU:  0.912E+02 SqF: 0.1717
+  Rf: 0.03689 His: 15.96 Bnd: 0.457 Dis:0.5804 Per :0.2794
+ j:  26 T: 0.718E-04 Suc: 15500 Eva:   547198 CPU:  0.965E+02 SqF: 0.1667
+  Rf: 0.02519 His: 15.79 Bnd: 0.428 Dis:0.5496 Per :0.3105
+ j:  27 T: 0.646E-04 Suc: 15500 Eva:   579472 CPU:  0.102E+03 SqF: 0.1645
+  Rf: 0.02565 His: 16.06 Bnd: 0.449 Dis:0.4594 Per :0.3025
+ j:  28 T: 0.581E-04 Suc: 15500 Eva:   614104 CPU:  0.108E+03 SqF: 0.1570
+  Rf: 0.02270 His: 15.13 Bnd: 0.405 Dis:0.3796 Per :0.3484
+ j:  29 T: 0.523E-04 Suc: 15500 Eva:   651064 CPU:  0.115E+03 SqF: 0.1516
+  Rf: 0.00380 His: 14.79 Bnd: 0.400 Dis:0.3169 Per :0.3731
+ j:  30 T: 0.471E-04 Suc: 15500 Eva:   689913 CPU:  0.121E+03 SqF: 0.1471
+  Rf: 0.01729 His: 14.29 Bnd: 0.319 Dis:0.3057 Per :0.3671
+ j:  31 T: 0.424E-04 Suc: 15500 Eva:   732244 CPU:  0.128E+03 SqF: 0.1424
+  Rf: 0.01925 His: 13.63 Bnd: 0.267 Dis:0.2959 Per :0.3647
+ j:  32 T: 0.382E-04 Suc: 15500 Eva:   776585 CPU:  0.136E+03 SqF: 0.1395
+  Rf: 0.01592 His: 13.69 Bnd: 0.247 Dis:0.2540 Per :0.3547
+ j:  33 T: 0.343E-04 Suc: 15500 Eva:   824536 CPU:  0.143E+03 SqF: 0.1361
+  Rf: 0.01067 His: 13.44 Bnd: 0.235 Dis:0.2201 Per :0.3604
+ j:  34 T: 0.309E-04 Suc: 15500 Eva:   879401 CPU:  0.152E+03 SqF: 0.1303
+  Rf: 0.00904 His: 12.99 Bnd: 0.197 Dis:0.1567 Per :0.3862
+ j:  35 T: 0.278E-04 Suc: 15500 Eva:   938731 CPU:  0.162E+03 SqF: 0.1295
+  Rf: 0.00630 His: 12.79 Bnd: 0.193 Dis:0.1713 Per :0.3825
+ j:  36 T: 0.250E-04 Suc: 15500 Eva:  1003565 CPU:  0.171E+03 SqF: 0.1242
+  Rf: 0.00666 His: 12.14 Bnd: 0.176 Dis:0.1259 Per :0.3674
+ j:  37 T: 0.225E-04 Suc: 15500 Eva:  1074151 CPU:  0.182E+03 SqF: 0.1216
+  Rf: 0.00773 His: 11.70 Bnd: 0.143 Dis:0.1400 Per :0.3833
+ j:  38 T: 0.203E-04 Suc: 15500 Eva:  1155377 CPU:  0.196E+03 SqF: 0.1166
+  Rf: 0.00597 His: 11.23 Bnd: 0.124 Dis:0.0960 Per :0.3582
+ j:  39 T: 0.182E-04 Suc: 15500 Eva:  1242942 CPU:  0.212E+03 SqF: 0.1146
+  Rf: 0.00885 His: 10.69 Bnd: 0.122 Dis:0.1028 Per :0.3541
+ j:  40 T: 0.164E-04 Suc: 15500 Eva:  1346612 CPU:  0.227E+03 SqF: 0.1108
+  Rf: 0.00547 His: 10.23 Bnd: 0.131 Dis:0.0615 Per :0.3514
+ j:  41 T: 0.148E-04 Suc: 15500 Eva:  1462607 CPU:  0.244E+03 SqF: 0.1069
+  Rf: 0.00573 His:  9.74 Bnd: 0.106 Dis:0.0517 Per :0.3775
+ j:  42 T: 0.133E-04 Suc: 15500 Eva:  1599812 CPU:  0.266E+03 SqF: 0.1026
+  Rf: 0.00229 His:  9.36 Bnd: 0.074 Dis:0.0345 Per :0.3578
+ j:  43 T: 0.120E-04 Suc: 15500 Eva:  1753832 CPU:  0.293E+03 SqF: 0.1013
+  Rf: 0.00349 His:  9.26 Bnd: 0.070 Dis:0.0239 Per :0.3464
+ j:  44 T: 0.108E-04 Suc: 13153 Eva:  1908832 CPU:  0.321E+03 SqF: 0.0988
+  Rf: 0.00194 His:  8.70 Bnd: 0.082 Dis:0.0187 Per :0.3594
+ j:  45 T: 0.970E-05 Suc: 11523 Eva:  2063832 CPU:  0.349E+03 SqF: 0.0974
+  Rf: 0.00507 His:  8.65 Bnd: 0.068 Dis:0.0103 Per :0.3676
+ j:  46 T: 0.873E-05 Suc:  9974 Eva:  2218832 CPU:  0.375E+03 SqF: 0.0955
+  Rf: 0.00330 His:  8.30 Bnd: 0.068 Dis:0.0103 Per :0.3747
+ j:  47 T: 0.786E-05 Suc:  8369 Eva:  2373832 CPU:  0.402E+03 SqF: 0.0934
+  Rf: 0.00125 His:  8.00 Bnd: 0.066 Dis:0.0041 Per :0.3768
+ j:  48 T: 0.707E-05 Suc:  6682 Eva:  2528832 CPU:  0.429E+03 SqF: 0.0905
+  Rf: 0.00452 His:  7.54 Bnd: 0.054 Dis:0.0062 Per :0.3752
+ j:  49 T: 0.636E-05 Suc:  5255 Eva:  2683832 CPU:  0.458E+03 SqF: 0.0882
+  Rf: 0.00448 His:  7.22 Bnd: 0.050 Dis:0.0031 Per :0.3841
+ j:  50 T: 0.573E-05 Suc:  4281 Eva:  2838832 CPU:  0.486E+03 SqF: 0.0869
+  Rf: 0.00342 His:  7.06 Bnd: 0.047 Dis:0.0000 Per :0.3833
+ j:  51 T: 0.515E-05 Suc:  3437 Eva:  2993832 CPU:  0.513E+03 SqF: 0.0841
+  Rf: 0.00286 His:  6.53 Bnd: 0.053 Dis:0.0000 Per :0.3760
+ j:  52 T: 0.464E-05 Suc:  2634 Eva:  3148832 CPU:  0.541E+03 SqF: 0.0830
+  Rf: 0.00350 His:  6.42 Bnd: 0.044 Dis:0.0010 Per :0.3764
+ j:  53 T: 0.417E-05 Suc:  2093 Eva:  3303832 CPU:  0.569E+03 SqF: 0.0808
+  Rf: 0.00167 His:  6.13 Bnd: 0.040 Dis:0.0000 Per :0.3865
+ j:  54 T: 0.376E-05 Suc:  1653 Eva:  3458832 CPU:  0.596E+03 SqF: 0.0792
+  Rf: 0.00293 His:  5.88 Bnd: 0.039 Dis:0.0000 Per :0.3940
+ j:  55 T: 0.338E-05 Suc:  1134 Eva:  3613832 CPU:  0.622E+03 SqF: 0.0781
+  Rf: 0.00287 His:  5.73 Bnd: 0.036 Dis:0.0000 Per :0.3921
+ j:  56 T: 0.304E-05 Suc:  1107 Eva:  3768832 CPU:  0.650E+03 SqF: 0.0763
+  Rf: 0.00280 His:  5.46 Bnd: 0.035 Dis:0.0000 Per :0.3886
+ j:  57 T: 0.274E-05 Suc:   596 Eva:  3923832 CPU:  0.674E+03 SqF: 0.0745
+  Rf: 0.00328 His:  5.20 Bnd: 0.034 Dis:0.0000 Per :0.3886
+ j:  58 T: 0.247E-05 Suc:   531 Eva:  4078832 CPU:  0.701E+03 SqF: 0.0736
+  Rf: 0.00115 His:  5.10 Bnd: 0.032 Dis:0.0000 Per :0.3890
+ j:  59 T: 0.222E-05 Suc:   358 Eva:  4233832 CPU:  0.726E+03 SqF: 0.0727
+  Rf: 0.00246 His:  4.98 Bnd: 0.030 Dis:0.0000 Per :0.3845
+ j:  60 T: 0.200E-05 Suc:   246 Eva:  4388832 CPU:  0.751E+03 SqF: 0.0711
+  Rf: 0.00135 His:  4.74 Bnd: 0.032 Dis:0.0000 Per :0.3839
+ j:  61 T: 0.180E-05 Suc:   181 Eva:  4543832 CPU:  0.777E+03 SqF: 0.0703
+  Rf: 0.00190 His:  4.64 Bnd: 0.029 Dis:0.0000 Per :0.3830
+ j:  62 T: 0.162E-05 Suc:   115 Eva:  4698832 CPU:  0.802E+03 SqF: 0.0698
+  Rf: 0.00225 His:  4.56 Bnd: 0.030 Dis:0.0000 Per :0.3816
+
+ Final Chi^2 against raw data ........................... : 0.5750
+
+   === GASBOR 2.3i (r10553) finished on   12-Dec-2026   14:56:34

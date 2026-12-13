@@ -1,0 +1,30 @@
+   C R Y S O L    Version 2.8.3 -- 12/08/15
+ 
+ Copyright 1996 --- D.Svergun, C.Barberato & M.H.J.Koch
+ 
+ --  Program  started  at   10-Dec-2026   20:10:27 --
+ 
+  Information read from file ............................ : oligomer00.sav
+ 
+ --------  Real space resolution and grid  -------- 
+ 
+  Maximum order of harmonic ............................. : 50
+  Order of Fibonacci grid ............................... : 18
+  Total number of directions ............................ : 4182
+ 
+ ------------  Reciprocal space grid  -------------
+ 
+  Maximum scattering angle .............................. : 0.1000
+  Number of angular points .............................. : 256
+ 
+ --- Structural parameters (sizes in angstroms) --- 
+ 
+  PDB file name ......................................... : oligomer.pdb
+  Number of atoms ....................................... : 538976288
+ Electron   Rg   :  47.37       Envelope   Rg      :  46.95    
+ Shape      Rg   :  47.44       Envelope  volume   : 0.5584E+06
+ Shell    volume : 0.9568E+05   Envelope  surface  : 0.3010E+05
+ Shell      Rg   :  58.64       Envelope  radius   :  92.53    
+ Shell    width  :  3.000       Envelope  diameter :  162.1    
+ Molecular Weight: 0.3234E+06   Dry volume         : 0.3920E+06
+ Displaced volume: 0.4062E+06   Average atomic rad.: 0.5645E-01

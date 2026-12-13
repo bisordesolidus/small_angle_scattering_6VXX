@@ -1,0 +1,55 @@
+  C R Y S O L    Version 2.8.3  -- 04/10/12
+ 
+ 
+ -- Program  started  at   10-Dec-2026   12:46:48--
+ 
+ --------  Real space resolution and grid  -------- 
+ 
+  Maximum order of harmonics ............................ : 30
+  Order of Fibonacci grid ............................... : 18
+  Total number of directions ............................ : 4182
+ 
+ ------------  Reciprocal space grid  -------------
+ 
+   in s = 4*pi*sin(theta)/lambda [1/angstrom] 
+  Maximum scattering angle .............................. : 0.3660
+  Number of angular points .............................. : 256
+ 
+ --- Structural parameters (sizes in angstroms) --- 
+ 
+ PDB file name .......................................... : oligomer.pdb
+  Number of atoms read .................................. : 22812
+ Geometric Center:   -0.000    0.000   -0.051
+  Number of C ........................................... : 14583
+  Number of N ........................................... : 3786
+  Number of O ........................................... : 4344
+  Number of S ........................................... : 99
+ Center of the excess electron density: -0.000 -0.000  0.352
+ Electron   Rg   :  47.37       Envelope   Rg      :  46.95    
+ Shape      Rg   :  47.44       Envelope  volume   : 0.5584E+06
+ Shell    volume : 0.9568E+05   Envelope  surface  : 0.3010E+05
+ Shell      Rg   :  58.64       Envelope  radius   :  92.53    
+ Shell    width  :  3.000       Envelope  diameter :  162.1    
+ Molecular Weight: 0.3234E+06   Dry volume         : 0.3920E+06
+ Displaced volume: 0.4062E+06   Average atomic rad.:  1.620    
+ Number of residuals :    2916
+ 
+ -- No data fitting, parameters entered manually --
+ 
+ Solvent density ........................................ : 0.3340
+ Contrast of the solvation shell ........................ : 3.000E-02
+ Average atomic radius .................................. : 1.620
+ Excluded Volume ........................................ : 4.0616E+05
+ Average atomic volume .................................. : 17.80
+ Rg ( Atoms - Excluded volume + Shell ) ................. : 48.10
+ Rg from the slope of net intensity ..................... : 48.86
+ Average electron density ............................... : 0.4252
+  
+ ----------------  Output files  ------------------
+  
+ Coefficients   saved to file oligomer01.flm
+ CRYSOL data    saved to file oligomer01.sav
+ Intensities    saved to file oligomer01.int
+ Net amplitudes saved to file oligomer01.alm
+ 
+  C R Y S O L    Version 2.8.3  -- 04/10/12 ----  terminated at   10-Dec-2026   12:47:18--

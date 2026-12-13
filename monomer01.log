@@ -1,0 +1,33 @@
+   C R Y S O L    Version 2.8.3 -- 12/08/15
+ 
+ Copyright 1996 --- D.Svergun, C.Barberato & M.H.J.Koch
+ 
+ --  Program  started  at   10-Dec-2026   16:16:58 --
+ 
+  Information read from file ............................ : monomer00.sav
+ 
+ --------  Real space resolution and grid  -------- 
+ 
+  Maximum order of harmonic ............................. : 50
+  Order of Fibonacci grid ............................... : 18
+  Total number of directions ............................ : 4182
+ 
+ ------------  Reciprocal space grid  -------------
+ 
+  Maximum scattering angle .............................. : 0.1000
+  Number of angular points .............................. : 256
+ 
+ --- Structural parameters (sizes in angstroms) --- 
+ 
+  PDB file name ......................................... : monomer.pdb
+  Number of atoms ....................................... : 538976288
+ Electron   Rg   :  43.79       Envelope   Rg      :  42.69    
+ Shape      Rg   :  43.85       Envelope  volume   : 0.2075E+06
+ Shell    volume : 0.4320E+05   Envelope  surface  : 0.1334E+05
+ Shell      Rg   :  50.53       Envelope  radius   :  92.80    
+ Shell    width  :  3.000       Envelope  diameter :  162.8    
+ Molecular Weight: 0.1078E+06   Dry volume         : 0.1307E+06
+ Displaced volume: 0.1354E+06   Average atomic rad.: 0.3914E-01
+ 
+ -- No data fitting, parameters entered manually --
+ 

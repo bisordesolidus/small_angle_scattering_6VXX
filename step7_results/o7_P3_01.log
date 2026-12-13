@@ -1,0 +1,49 @@
+2026-12-10 10:36:39 PM q range of input data: 0.001 < q < 0.144
+2026-12-10 10:36:39 PM Maximum dimension: 152.800
+2026-12-10 10:36:39 PM Sampling ratio: 3.000
+2026-12-10 10:36:39 PM Requested real space voxel size: 7.163
+2026-12-10 10:36:39 PM Number of electrons: 10000.000
+2026-12-10 10:36:39 PM Recenter: True
+2026-12-10 10:36:39 PM Recenter Steps: [501, 1001, 1501, 2001, 2501, 3001, 3501, 4001, 4501, 5001, 5501, 6001, 6501, 7001, 7501, 8001]
+2026-12-10 10:36:39 PM Recenter Mode: com
+2026-12-10 10:36:39 PM NCS: 3
+2026-12-10 10:36:39 PM NCS Type: cyclical
+2026-12-10 10:36:39 PM NCS Steps: [3000, 5000, 7000, 9000]
+2026-12-10 10:36:39 PM NCS Axis: 1
+2026-12-10 10:36:39 PM Positivity: True
+2026-12-10 10:36:39 PM Extrapolate high q: True
+2026-12-10 10:36:39 PM Shrinkwrap: True
+2026-12-10 10:36:39 PM Shrinkwrap Old Method: False
+2026-12-10 10:36:39 PM Shrinkwrap sigma start (angstroms): 21.4875
+2026-12-10 10:36:39 PM Shrinkwrap sigma end (angstroms): 10.74375
+2026-12-10 10:36:39 PM Shrinkwrap sigma start (voxels): 3.0
+2026-12-10 10:36:39 PM Shrinkwrap sigma end (voxels): 1.5
+2026-12-10 10:36:39 PM Shrinkwrap sigma decay: 0.99
+2026-12-10 10:36:39 PM Shrinkwrap threshold fraction: 0.2
+2026-12-10 10:36:39 PM Shrinkwrap iterations: 20
+2026-12-10 10:36:39 PM Shrinkwrap starting step: 0
+2026-12-10 10:36:39 PM Enforce connectivity: True
+2026-12-10 10:36:39 PM Enforce connectivity steps: [1000]
+2026-12-10 10:36:39 PM Chi2 end fraction: 1.000e-03
+2026-12-10 10:36:39 PM Maximum number of steps: 10000
+2026-12-10 10:36:39 PM Grid size (voxels): 64 x 64 x 64
+2026-12-10 10:36:39 PM Real space box width (angstroms): 458.400
+2026-12-10 10:36:39 PM Real space box range (angstroms): -229.200 < x < 222.038
+2026-12-10 10:36:39 PM Real space box volume (angstroms^3): 96323848.704
+2026-12-10 10:36:39 PM Real space voxel size (angstroms): 7.163
+2026-12-10 10:36:39 PM Real space voxel volume (angstroms^3): 367.446
+2026-12-10 10:36:40 PM Reciprocal space box width (angstroms^(-1)): 0.864
+2026-12-10 10:36:40 PM Reciprocal space box range (angstroms^(-1)): -0.439 < qx < 0.425
+2026-12-10 10:36:40 PM Maximum q vector (diagonal) (angstroms^(-1)): 0.760
+2026-12-10 10:36:40 PM Number of q shells: 55
+2026-12-10 10:36:40 PM Width of q shells (angstroms^(-1)): 0.014
+2026-12-10 10:36:40 PM Random seed: 1803430458
+2026-12-10 10:36:40 PM 
+ Step     Chi2     Rg    Support Volume
+2026-12-10 10:36:40 PM  ----- --------- ------- --------------
+2026-12-10 10:36:40 PM An error occured, aborting.
+2026-12-10 10:36:40 PM Traceback (most recent call last):
+  File "bioxtasraw\DENSS.py", line 6372, in runDenss
+  File "bioxtasraw\DENSS.py", line 1713, in reconstruct_abinitio_from_scattering_profile
+ValueError: operands could not be broadcast together with shapes (55,) (56,) 
+
